@@ -11,9 +11,38 @@
 
 Mtrack helps citizens report, track, and resolve local infrastructure issues. It includes photo evidence, category selection, map-based location capture, complaint tracking, and an admin dashboard.
 
-<p>
+## Website Preview
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://vishwa-sunny.github.io/M-track-public-issue-report-portal/">
+        <img src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg" alt="Infrastructure maintenance" width="100%">
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://vishwa-sunny.github.io/M-track-public-issue-report-portal/submit">
+        <img src="https://images.pexels.com/photos/4239146/pexels-photo-4239146.jpeg" alt="Public sanitation issue" width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://vishwa-sunny.github.io/M-track-public-issue-report-portal/submit">
+        <img src="https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg" alt="Public health issue" width="100%">
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://vishwa-sunny.github.io/M-track-public-issue-report-portal/track">
+        <img src="https://images.pexels.com/photos/1152359/pexels-photo-1152359.jpeg" alt="Parks and recreation issue" width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
   <a href="https://vishwa-sunny.github.io/M-track-public-issue-report-portal/">
-    <img src="https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg" alt="Mtrack project preview" width="100%">
+    <strong>Explore the live Mtrack website</strong>
   </a>
 </p>
 
@@ -41,8 +70,6 @@ GitHub Pages must be enabled for the repository and set to deploy from **GitHub 
 npm install
 npm run dev
 ```
-
-Open **http://localhost:5173** in your browser.
 
 ### Production build
 
