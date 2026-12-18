@@ -1,0 +1,176 @@
+.submitPage {
+  padding: var(--space-xl) 0;
+  background-color: var(--color-background-alt);
+  min-height: calc(100vh - 200px);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.pageHeader {
+  margin-bottom: var(--space-xl);
+  text-align: center;
+}
+
+.pageTitle {
+  font-size: 2rem;
+  color: var(--color-text);
+  margin-bottom: var(--space-md);
+}
+
+.pageDescription {
+  color: var(--color-text-light);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Success Message Styles */
+.successMessage {
+  background-color: white;
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  animation: slideUp 0.5s ease-out;
+}
+
+.successIcon {
+  width: 80px;
+  height: 80px;
+  background-color: var(--color-accepted);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-lg);
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.successTitle {
+  font-size: 1.8rem;
+  color: var(--color-text);
+  margin-bottom: var(--space-md);
+}
+
+.successText {
+  color: var(--color-text-light);
+  margin-bottom: var(--space-xl);
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.complaintInfoBox {
+  background-color: var(--color-background-alt);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.infoItem {
+  margin-bottom: var(--space-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+.infoLabel {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.infoValue {
+  font-weight: 600;
+  color: var(--color-teal);
+  font-size: 1.1rem;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.pendingBadge {
+  background-color: var(--color-pending);
+  color: var(--color-text);
+}
+
+.infoText {
+  color: var(--color-text-light);
+  font-size: 0.875rem;
+  margin-top: var(--space-md);
+  margin-bottom: 0;
+}
+
+.successActions {
+  display: flex;
+  gap: var(--space-md);
+  justify-content: center;
+}
+
+.trackButton {
+  background-color: var(--color-teal);
+  color: white;
+  font-weight: 600;
+  padding: var(--space-sm) var(--space-xl);
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.trackButton:hover {
+  background-color: #5a7580;
+  transform: translateY(-2px);
+}
+
+.newButton {
+  background-color: white;
+  color: var(--color-teal);
+  border: 2px solid var(--color-teal);
+  font-weight: 600;
+  padding: var(--space-sm) var(--space-xl);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.newButton:hover {
+  background-color: rgba(110, 136, 148, 0.1);
+  transform: translateY(-2px);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .submitPage {
+    padding: var(--space-md) 0;
+  }
+  
+  .successActions {
+    flex-direction: column;
+  }
+  
+  .trackButton, .newButton {
+    width: 100%;
+  }
+}

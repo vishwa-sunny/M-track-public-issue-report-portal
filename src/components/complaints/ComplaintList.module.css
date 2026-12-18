@@ -1,0 +1,190 @@
+.complaintList {
+  background-color: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.listHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-md) var(--space-lg);
+  background-color: var(--color-background-alt);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.filterControls {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.filterButton {
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-light);
+  font-size: 0.875rem;
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-pill);
+  transition: all var(--transition-fast);
+}
+
+.filterButton:hover {
+  border-color: var(--color-teal);
+  color: var(--color-teal);
+}
+
+.filterButton.active {
+  background-color: var(--color-teal);
+  border-color: var(--color-teal);
+  color: white;
+}
+
+.searchBar {
+  width: 300px;
+}
+
+.searchBar input {
+  width: 100%;
+  padding: var(--space-xs) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+}
+
+.complaintListLoading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--space-xl);
+  background-color: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  color: var(--color-text-light);
+}
+
+.noComplaints {
+  padding: var(--space-xl);
+  text-align: center;
+  color: var(--color-text-light);
+}
+
+.complaintItems {
+  display: flex;
+  flex-direction: column;
+}
+
+.complaintItem {
+  padding: var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+  transition: all var(--transition-normal);
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.complaintItem:last-child {
+  border-bottom: none;
+}
+
+.complaintItem:hover {
+  background-color: var(--color-background-alt);
+  transform: translateX(5px);
+}
+
+.complaintMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-sm);
+}
+
+.badge {
+  display: inline-block;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.pendingBadge {
+  background-color: var(--color-pending);
+  color: var(--color-text);
+}
+
+.acceptedBadge {
+  background-color: var(--color-accepted);
+  color: white;
+}
+
+.completedBadge {
+  background-color: var(--color-completed);
+  color: white;
+}
+
+.complaintDate {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+}
+
+.complaintTitle {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-sm);
+  color: var(--color-text);
+}
+
+.complaintDetails {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.detailGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.detailLabel {
+  font-size: 0.75rem;
+  color: var(--color-text-light);
+  margin-bottom: 2px;
+}
+
+.detailValue {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.complaintPreview {
+  margin-bottom: var(--space-md);
+}
+
+.complaintPreview p {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  margin: 0;
+}
+
+.complaintImageIndicator {
+  font-size: 0.75rem;
+  color: var(--color-teal);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .listHeader {
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+  
+  .searchBar {
+    width: 100%;
+  }
+  
+  .complaintDetails {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+}

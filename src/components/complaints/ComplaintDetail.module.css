@@ -1,0 +1,272 @@
+.complaintDetail {
+  background-color: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.complaintHeader {
+  margin-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-lg);
+}
+
+.complaintTitle {
+  font-size: 1.8rem;
+  margin-bottom: var(--space-md);
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.statusSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.currentStatus {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.statusLabel {
+  font-weight: 500;
+  color: var(--color-text-light);
+}
+
+.badge {
+  display: inline-block;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.pendingBadge {
+  background-color: var(--color-pending);
+  color: var(--color-text);
+}
+
+.acceptedBadge {
+  background-color: var(--color-accepted);
+  color: white;
+}
+
+.completedBadge {
+  background-color: var(--color-completed);
+  color: white;
+}
+
+.statusActions {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.statusButton {
+  padding: var(--space-sm) var(--space-md);
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  flex: 1;
+}
+
+.acceptButton {
+  background-color: var(--color-accepted);
+  color: white;
+}
+
+.acceptButton:hover:not(:disabled) {
+  background-color: #5aae48;
+}
+
+.pendingButton {
+  background-color: var(--color-pending);
+  color: var(--color-text);
+}
+
+.pendingButton:hover:not(:disabled) {
+  background-color: #e0a76e;
+}
+
+.completedButton {
+  background-color: var(--color-completed);
+  color: white;
+}
+
+.completedButton:hover:not(:disabled) {
+  background-color: #3a7267;
+}
+
+.statusButton.active {
+  position: relative;
+  box-shadow: 0 0 0 2px white, 0 0 0 4px currentColor;
+}
+
+.statusButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.complaintMeta {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  background-color: var(--color-background-alt);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-xl);
+}
+
+.metaItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metaLabel {
+  font-size: 0.75rem;
+  color: var(--color-text-light);
+}
+
+.metaValue {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.complaintContent {
+  margin-bottom: var(--space-xl);
+}
+
+.complaintSection {
+  margin-bottom: var(--space-xl);
+}
+
+.complaintSection:last-child {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  font-size: 1.2rem;
+  margin-bottom: var(--space-md);
+  color: var(--color-teal);
+  font-weight: 600;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.locationAddress {
+  margin-bottom: var(--space-md);
+  font-weight: 500;
+}
+
+.mapContainer {
+  height: 300px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.imagesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.imageContainer {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  aspect-ratio: 1;
+}
+
+.imageContainer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-normal);
+}
+
+.imageContainer:hover img {
+  transform: scale(1.05);
+}
+
+.reporterInfo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  background-color: var(--color-background-alt);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+}
+
+.reporterItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.reporterLabel {
+  font-size: 0.75rem;
+  color: var(--color-text-light);
+}
+
+.reporterValue {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.complaintActions {
+  display: flex;
+  justify-content: flex-start;
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-lg);
+}
+
+.backButton {
+  background-color: var(--color-background-alt);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.backButton:hover {
+  background-color: var(--color-border);
+}
+
+@media (max-width: 992px) {
+  .complaintMeta,
+  .reporterInfo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .complaintDetail {
+    padding: var(--space-md);
+  }
+  
+  .statusActions {
+    flex-direction: column;
+  }
+  
+  .complaintMeta,
+  .reporterInfo {
+    grid-template-columns: 1fr;
+  }
+  
+  .imagesGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+}

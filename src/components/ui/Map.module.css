@@ -1,0 +1,23 @@
+.mapContainer {
+  margin-bottom: var(--space-lg);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.mapHelper {
+  margin-top: var(--space-sm);
+  margin-bottom: 0;
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  text-align: center;
+}
+
+/* Override Leaflet default styles */
+:global(.leaflet-container) {
+  border-radius: var(--radius-md);
+}
+
+:global(.leaflet-control-attribution) {
+  font-size: 10px;
+}

@@ -1,0 +1,115 @@
+.loginPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 200px);
+  background-color: var(--color-background-alt);
+  padding: var(--space-xl) 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 0 var(--space-md);
+}
+
+.loginCard {
+  background-color: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-xl);
+  animation: fadeIn 0.5s ease-out;
+}
+
+.loginHeader {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.loginTitle {
+  font-size: 1.8rem;
+  color: var(--color-text);
+  margin-bottom: var(--space-xs);
+}
+
+.loginDescription {
+  color: var(--color-text-light);
+  font-size: 0.9rem;
+}
+
+.loginForm {
+  margin-bottom: var(--space-lg);
+}
+
+.formGroup {
+  margin-bottom: var(--space-md);
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  font-weight: 500;
+}
+
+.errorMessage {
+  color: var(--color-error);
+  margin-bottom: var(--space-md);
+  font-size: 0.875rem;
+}
+
+.loginButton {
+  background-color: var(--color-teal);
+  color: white;
+  width: 100%;
+  padding: var(--space-md);
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.loginButton:hover:not(:disabled) {
+  background-color: #5a7580;
+  transform: translateY(-2px);
+}
+
+.loginButton:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.loginHelp {
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.helpText {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  margin-bottom: var(--space-sm);
+}
+
+.demoCredentials {
+  background-color: var(--color-background-alt);
+  padding: var(--space-sm);
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  font-family: monospace;
+  text-align: left;
+  display: inline-block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

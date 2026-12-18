@@ -1,0 +1,152 @@
+.header {
+  background-color: var(--color-teal);
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-md) var(--space-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo h1 {
+  color: white;
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.logo a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+}
+
+.navList {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navList li {
+  margin-left: var(--space-md);
+}
+
+.navList a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+}
+
+.navList a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.loginButton {
+  background-color: white;
+  color: var(--color-teal) !important;
+  padding: var(--space-xs) var(--space-md) !important;
+  border-radius: var(--radius-md);
+  font-weight: 600 !important;
+  transition: all var(--transition-normal);
+}
+
+.loginButton:hover {
+  background-color: var(--color-cream) !important;
+  transform: translateY(-1px);
+}
+
+.logoutButton {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: 500;
+  padding: var(--space-xs) var(--space-sm);
+  cursor: pointer;
+  font-family: var(--font-family);
+  font-size: 1rem;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+}
+
+.logoutButton:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menuToggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.bar {
+  height: 3px;
+  width: 100%;
+  background-color: white;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .menuToggle {
+    display: flex;
+  }
+  
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-teal);
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height var(--transition-normal);
+  }
+  
+  .nav.active {
+    max-height: 300px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .navList {
+    flex-direction: column;
+    width: 100%;
+    padding: var(--space-md);
+  }
+  
+  .navList li {
+    margin: 0;
+    margin-bottom: var(--space-sm);
+    width: 100%;
+  }
+  
+  .navList a {
+    display: block;
+    padding: var(--space-sm);
+    width: 100%;
+  }
+  
+  .loginButton, .logoutButton {
+    width: 100%;
+    text-align: center;
+  }
+}

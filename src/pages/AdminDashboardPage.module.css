@@ -1,0 +1,96 @@
+.dashboardPage {
+  padding: var(--space-xl) 0;
+  background-color: var(--color-background-alt);
+  min-height: calc(100vh - 200px);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.dashboardHeader {
+  margin-bottom: var(--space-xl);
+}
+
+.dashboardTitle {
+  font-size: 2rem;
+  color: var(--color-text);
+  margin-bottom: var(--space-xs);
+}
+
+.dashboardSubtitle {
+  color: var(--color-text-light);
+}
+
+.statsCards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.statCard {
+  background-color: white;
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  transition: transform var(--transition-normal);
+  border-top: 4px solid var(--color-teal);
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+}
+
+.pendingCard {
+  border-top-color: var(--color-pending);
+}
+
+.acceptedCard {
+  border-top-color: var(--color-accepted);
+}
+
+.completedCard {
+  border-top-color: var(--color-completed);
+}
+
+.statValue {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-xs);
+  color: var(--color-text);
+}
+
+.statLabel {
+  color: var(--color-text-light);
+  font-weight: 500;
+}
+
+.complaintListSection {
+  margin-bottom: var(--space-xxl);
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-lg);
+  color: var(--color-text);
+}
+
+@media (max-width: 992px) {
+  .statsCards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .statsCards {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboardPage {
+    padding: var(--space-md) 0;
+  }
+}

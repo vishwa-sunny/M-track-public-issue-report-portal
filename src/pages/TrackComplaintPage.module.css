@@ -1,0 +1,34 @@
+.trackPage {
+  padding: var(--space-xl) 0;
+  background-color: var(--color-background-alt);
+  min-height: calc(100vh - 200px);
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.pageHeader {
+  margin-bottom: var(--space-xl);
+  text-align: center;
+}
+
+.pageTitle {
+  font-size: 2rem;
+  color: var(--color-text);
+  margin-bottom: var(--space-md);
+}
+
+.pageDescription {
+  color: var(--color-text-light);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .trackPage {
+    padding: var(--space-md) 0;
+  }
+}
